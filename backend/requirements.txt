@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+google-genai
+langgraph
+langchain
+llama-index
+sqlalchemy
+psycopg2-binary
+pgvector
+python-dotenv
+pydantic
